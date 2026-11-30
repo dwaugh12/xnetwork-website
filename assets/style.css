@@ -105,3 +105,13 @@ h3.sub{color:var(--gd);font-size:1.15rem;margin:28px 0 10px;letter-spacing:.04em
 
 /* Keep section anchors clear of the sticky nav */
 .svc-block, .photo-card[id], .card[id], .feature[id]{scroll-margin-top:9rem}
+
+/* 30 Nov 2026 — careers / we're hiring */
+.hiring-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 22px;padding:12px 20px;background:var(--gd);color:#0b0b0b;border-bottom:1px solid #2a2410;text-align:center}
+.hiring-banner p{margin:0;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem}
+.hiring-banner .btn-book{margin-top:0;border-color:#0b0b0b;color:#0b0b0b;background:transparent}
+.hiring-banner .btn-book:hover{background:#0b0b0b;color:var(--gd)}
+form.apply fieldset.tickets{border:1px solid #2a2410;padding:16px 16px 8px;margin:8px 0;background:#111}
+form.apply fieldset.tickets legend{color:var(--gd);padding:0 8px;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+.form-note.compact{margin-top:0;margin-bottom:8px;font-size:.9rem}
+.honey{position:absolute;left:-9999px;height:0;width:0;opacity:0;pointer-events:none}
