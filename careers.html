@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We're Hiring | X Network Ltd</title>
+<meta name="description" content="We're hiring at X Network Ltd. Apply online with your CV for groundwork, labour, water mains, jet washing, traffic management, plant and skilled trades.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+<!-- X Ads pixel slot (account id: oftlz). Paste X's base pixel code here when Dave approves going live. Nothing loaded yet. -->
+</head>
+<body>
+<header><div class="nav"><a href="index.html"><img src="assets/logo.png" alt="X Network Ltd"></a><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="we-are.html">We are</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="safety.html">Safety</a></li>
+<li><a href="accreditations.html">Accreditations</a></li>
+<li><a href="blog/index.html">Blog</a></li>
+<li><a href="careers.html" class="on">Careers</a></li>
+<li><a href="book.html">Book</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></div></header>
+
+<section class="wrap">
+<h2>We're hiring</h2>
+<p class="lead">We're looking for reliable people who take pride in their work and put safety first. If that sounds like you, we'd like to hear from you.</p>
+
+<h3 class="sub">Roles we invite applications for</h3>
+<ul class="accredit-list">
+  <li>Groundworkers</li>
+  <li>Labourers</li>
+  <li>Operatives for water mains and services</li>
+  <li>Jet washing operatives</li>
+  <li>Traffic management</li>
+  <li>Plant operators</li>
+  <li>Skilled trades</li>
+</ul>
+
+<p class="lead follow-on">Send your details and CV with the form below, or email your CV to <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a>.</p>
+
+<!--
+  Form backend: Formsubmit (https://formsubmit.co), posting to xnetworkltd@gmail.com.
+  Supports CV file uploads (multipart, 10 MB total limit). No account was created.
+  One-time activation: the first submission emails xnetworkltd@gmail.com a
+  confirmation link. Dave must click “Activate Form” before applications (and
+  CV attachments) are delivered. Submissions made before activation are kept
+  for 30 days, but uploaded files are not retained.
+  Optional later: after activation, Formsubmit can provide a random endpoint
+  string so the email address is not in the page source. Do not enable until
+  Dave approves going live.
+-->
+<form class="book apply" action="https://formsubmit.co/xnetworkltd@gmail.com" method="POST" enctype="multipart/form-data">
+<p class="form-note">This form is sent through Formsubmit (formsubmit.co) to xnetworkltd@gmail.com so your CV can be attached. Until the form is activated, or if you prefer, email your CV to <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a>. Required fields are marked with an asterisk (*).</p>
+
+<input type="hidden" name="_subject" value="Careers application — X Network Ltd">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+
+<label for="name">Name *</label>
+<input id="name" name="name" type="text" autocomplete="name" required>
+
+<label for="phone">Phone *</label>
+<input id="phone" name="phone" type="tel" autocomplete="tel" required>
+
+<label for="email">Email *</label>
+<input id="email" name="email" type="email" autocomplete="email" required>
+
+<label for="role">Role *</label>
+<select id="role" name="role" required>
+<option value="">Please choose a role</option>
+<option value="Groundworker">Groundworker</option>
+<option value="Labourer">Labourer</option>
+<option value="Operative — water mains and services">Operative — water mains and services</option>
+<option value="Jet washing operative">Jet washing operative</option>
+<option value="Traffic management">Traffic management</option>
+<option value="Plant operator">Plant operator</option>
+<option value="Skilled trades">Skilled trades</option>
+<option value="Other">Other</option>
+</select>
+
+<label for="location">Location / town *</label>
+<input id="location" name="location" type="text" autocomplete="address-level2" required>
+
+<label for="experience">Years of experience *</label>
+<input id="experience" name="years_of_experience" type="text" inputmode="decimal" required>
+
+<fieldset class="tickets">
+<legend>Tickets held</legend>
+<p class="form-note compact">Tick all that apply. If you hold something else, add it under Other.</p>
+<label class="consent"><input type="checkbox" name="ticket_cscs" value="Yes"><span>CSCS</span></label>
+<label class="consent"><input type="checkbox" name="ticket_nrswa" value="Yes"><span>NRSWA / street works</span></label>
+<label class="consent"><input type="checkbox" name="ticket_eusr" value="Yes"><span>EUSR</span></label>
+<label class="consent"><input type="checkbox" name="ticket_cpcs_npors" value="Yes"><span>CPCS / NPORS</span></label>
+<label for="ticket_other">Other tickets</label>
+<input id="ticket_other" name="ticket_other" type="text">
+</fieldset>
+
+<label for="licence">Driving licence *</label>
+<select id="licence" name="driving_licence" required>
+<option value="">Please choose</option>
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+</select>
+
+<label for="cv">CV upload *</label>
+<input id="cv" name="attachment" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+<p class="form-note compact">PDF or Word, up to 10 MB.</p>
+
+<label for="message">Short message</label>
+<textarea id="message" name="message" rows="5"></textarea>
+
+<label class="consent">
+<input id="consent" name="consent" type="checkbox" value="Yes" required>
+<span>I agree that X Network Ltd can use my details and CV only for recruitment. Applications are kept for 6 months. Email <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a> if you want your details deleted. *</span>
+</label>
+
+<button type="submit">Send application</button>
+</form>
+
+<p class="form-note">Or email your CV to <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a>.</p>
+</section>
+
+<footer><p class="motto">We can. We will. We shall.</p>
+<p class="copyright-notice">&copy; 2026 X Network Ltd / David Waugh (Company No. 17245671). All rights reserved.</p>
+<p><a href="tel:+447575645447">07575 645447</a> &middot; <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a></p></footer>
+</body>
+</html>
