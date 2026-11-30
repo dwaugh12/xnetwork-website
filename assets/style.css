@@ -18,7 +18,7 @@ button{cursor:pointer;background:var(--gd);color:var(--bk);border:0;padding:14px
 footer{border-top:1px solid #2a2410;text-align:center;padding:30px 20px;color:var(--mu);font-size:.9rem}
 @media(max-width:600px){.nav{justify-content:center}.nav ul{gap:14px;justify-content:center}.hero{padding:70px 16px}}
 
-/* Services upgrade 17 Nov 2026 — preview only */
+/* Services layout */
 .hero .tagline{margin:16px auto 0;color:var(--mu);font-size:1.08rem;max-width:640px}
 .feature{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;margin:28px 0 10px}
 .feature.reverse{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
@@ -55,7 +55,7 @@ footer .motto{font-size:1rem;margin-bottom:8px}
 .follow-on{margin-top:36px}
 
 
-/* 22 Nov 2026 — We are X Network + Book (draft only, not live) */
+/* We are X Network + Book */
 .hero.compact{padding:80px 20px 60px}
 .hero.compact img{width:min(220px,50%)}
 .hero.compact h1{font-size:clamp(1.8rem,5vw,3rem);margin:20px 0 8px}
@@ -78,3 +78,30 @@ form.book .consent input{width:auto;margin-top:4px;flex:0 0 auto;accent-color:va
 @media(max-width:600px){
   .hero .btn + .btn, .cta .btn + .btn{margin-left:0;display:block}
 }
+
+
+/* 30 Nov 2026 — copyright, accreditations, blog, tighter nav */
+.copyright-notice{color:var(--mu);font-size:.85rem;max-width:720px;margin:8px auto;line-height:1.5}
+.accredit-list{list-style:none;margin:12px 0 28px;padding:0;max-width:800px}
+.accredit-list li{border-left:3px solid var(--gd);padding:10px 0 10px 16px;margin:0 0 8px}
+h3.sub{color:var(--gd);font-size:1.15rem;margin:28px 0 10px;letter-spacing:.04em;text-transform:uppercase}
+.note{color:var(--mu);max-width:800px;margin:20px 0}
+.legal{font-size:.9rem;color:var(--mu);border-top:1px solid #2a2410;padding-top:20px;margin-top:30px;max-width:800px}
+.blog-list{display:grid;gap:22px;margin-top:24px;max-width:800px}
+.blog-list article{border:1px solid #2a2410;border-top:3px solid var(--gd);padding:26px;background:#111}
+.blog-meta{color:var(--gd);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.prose{max-width:760px}
+.prose p{color:var(--mu);margin:0 0 16px;font-size:1.05rem}
+.prose ul{margin:0 0 20px 0;padding:0;list-style:none}
+.prose ul li{border-left:3px solid var(--gd);padding:8px 0 8px 16px;margin:0 0 8px;color:var(--tx)}
+@media(max-width:1100px){
+  .nav ul{gap:14px}
+  .nav ul a{font-size:.85rem;letter-spacing:.04em}
+}
+@media(max-width:700px){
+  .nav ul{gap:10px 14px}
+  .nav ul a{font-size:.8rem;letter-spacing:.03em}
+}
+
+/* Keep section anchors clear of the sticky nav */
+.svc-block, .photo-card[id], .card[id], .feature[id]{scroll-margin-top:9rem}
