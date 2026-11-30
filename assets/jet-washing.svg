@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#0b0b0b"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#2a2410"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#g)"/>
+  <text x="540" y="160" text-anchor="middle" fill="#c9a227" font-family="Cinzel, Times New Roman, serif" font-size="54" letter-spacing="10">JET WASHING</text>
+  <text x="540" y="220" text-anchor="middle" fill="#9a968c" font-family="Georgia, serif" font-size="28">Driveways. Patios. Site and plant clean-down.</text>
+  <!-- stylised lance and spray -->
+  <g transform="translate(540,640)" fill="none" stroke="#c9a227" stroke-width="6" stroke-linecap="round">
+    <path d="M-260,80 L-40,10"/>
+    <path d="M-40,10 L20,-10" stroke-width="10"/>
+    <path d="M28,-16 L210,80" stroke="#e8e6e1" stroke-opacity="0.7" stroke-width="2"/>
+    <path d="M28,-16 L230,40" stroke="#e8e6e1" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M28,-16 L230,120" stroke="#e8e6e1" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M28,-16 L180,160" stroke="#c9a227" stroke-opacity="0.4" stroke-width="2"/>
+  </g>
+  <rect x="180" y="760" width="720" height="12" fill="#c9a227" opacity="0.25"/>
+  <rect x="180" y="790" width="720" height="8" fill="#c9a227" opacity="0.15"/>
+  <text x="540" y="1000" text-anchor="middle" fill="#c9a227" font-family="Cinzel, Times New Roman, serif" font-size="18" letter-spacing="6">We can. We will. We shall.</text>
+</svg>
