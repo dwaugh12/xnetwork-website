@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a quote and arrange a call for X Network Ltd satellite internet. We visit the site first, then we quote.">
+  <title>Request a quote | Satellite internet | X Network Ltd</title>
+  <link rel="icon" href="assets/logo.png">
+  <style>
+    :root {
+      --bk: #0b0b0b;
+      --bk-soft: #111;
+      --gd: #c9a227;
+      --gd-dim: #8a7018;
+      --tx: #e8e6e1;
+      --mu: #9a968c;
+      --line: #2a2410;
+      --input: #141414;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bk);
+      color: var(--tx);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--gd); text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .draft-banner {
+      background: var(--gd);
+      color: var(--bk);
+      text-align: center;
+      padding: 12px 16px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      font-size: .82rem;
+      position: relative;
+      z-index: 30;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(11,11,11,.95);
+      border-bottom: 1px solid var(--line);
+      z-index: 20;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav img { height: 46px; width: auto; }
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    .nav ul a {
+      color: var(--tx);
+      font-size: .95rem;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    .nav ul a:hover, .nav ul a.on { color: var(--gd); }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 72px 20px 56px;
+      background:
+        radial-gradient(ellipse at 50% 120%, rgba(201,162,39,.16), transparent 52%),
+        radial-gradient(circle at 50% 30%, #1c1708, #0b0b0b 72%);
+    }
+    .sky {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .stars span {
+      position: absolute;
+      width: var(--s, 2px);
+      height: var(--s, 2px);
+      background: #f3e6c0;
+      border-radius: 50%;
+      opacity: .55;
+      box-shadow: 0 0 6px rgba(201,162,39,.35);
+      animation: twinkle ease-in-out infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: .25; }
+      50% { opacity: .9; }
+    }
+    .hero-inner { position: relative; z-index: 2; }
+    .kicker {
+      color: var(--gd);
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-size: .78rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5.5vw, 3.2rem);
+      letter-spacing: .03em;
+      margin-bottom: 12px;
+    }
+    .hero .lead {
+      margin: 0 auto;
+      max-width: 640px;
+    }
+    .sat-mark {
+      width: 180px;
+      margin: 0 auto 22px;
+      filter: drop-shadow(0 0 12px rgba(201,162,39,.35));
+    }
+    .motto {
+      color: var(--gd);
+      font-size: .95rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      margin-top: 22px;
+    }
+
+    section.wrap { max-width: 1100px; margin: auto; padding: 56px 20px 80px; }
+    h2 { color: var(--gd); font-size: 1.7rem; margin-bottom: 12px; }
+    .lead, .muted { color: var(--mu); }
+    .lead { max-width: 720px; font-size: 1.08rem; }
+    .lead + .lead { margin-top: 14px; }
+    .rule {
+      width: 64px;
+      height: 2px;
+      background: var(--gd);
+      border: 0;
+      margin: 0 0 22px;
+    }
+
+    .form-shell {
+      max-width: 760px;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gd);
+      background: var(--bk-soft);
+      padding: 32px 28px 36px;
+      margin-top: 28px;
+    }
+
+    form { display: grid; gap: 14px; max-width: none; margin-top: 8px; }
+    form label { color: var(--tx); font-size: .95rem; }
+    form input, form select, form textarea {
+      width: 100%;
+      background: var(--input);
+      border: 1px solid #333;
+      color: var(--tx);
+      padding: 12px;
+      font: inherit;
+    }
+    form textarea { min-height: 120px; resize: vertical; }
+    form select { appearance: auto; }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 18px;
+    }
+    .field { display: grid; gap: 6px; }
+    fieldset.choices {
+      border: 1px solid var(--line);
+      padding: 16px 16px 10px;
+      margin: 4px 0;
+      background: #0f0f0f;
+    }
+    fieldset.choices legend {
+      color: var(--gd);
+      padding: 0 8px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      font-size: .85rem;
+    }
+    .choice-list { display: grid; gap: 8px; margin-top: 8px; }
+    .consent, .choice {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--mu);
+      font-size: .95rem;
+    }
+    .consent { color: var(--mu); }
+    .consent input, .choice input {
+      width: auto;
+      margin-top: 4px;
+      flex: 0 0 auto;
+      accent-color: var(--gd);
+    }
+    .choice span { color: var(--tx); }
+    button[type="submit"] {
+      cursor: pointer;
+      background: var(--gd);
+      color: var(--bk);
+      border: 0;
+      padding: 14px;
+      font: inherit;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-top: 6px;
+    }
+    button[type="submit"]:hover { filter: brightness(1.05); }
+    button[type="submit"]:disabled { opacity: .7; cursor: wait; }
+    .form-note { color: var(--mu); font-size: .95rem; max-width: 720px; margin-top: 22px; }
+    .form-note.compact { margin-top: 0; margin-bottom: 4px; font-size: .9rem; }
+    .form-status {
+      display: none;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gd);
+      color: var(--tx);
+      background: #0f0f0f;
+    }
+    .form-status.show { display: block; }
+    .form-status strong { color: var(--gd); display: block; margin-bottom: 4px; }
+    .honey {
+      position: absolute;
+      left: -9999px;
+      height: 0;
+      width: 0;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .other-detail { display: none; }
+    .other-detail.show { display: grid; gap: 6px; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      text-align: center;
+      padding: 36px 20px 48px;
+      color: var(--mu);
+      font-size: .9rem;
+    }
+    footer .motto { font-size: 1rem; margin-bottom: 10px; color: var(--gd); letter-spacing: .15em; text-transform: uppercase; }
+    footer .copyright-notice { max-width: 720px; margin: 8px auto; line-height: 1.5; }
+    footer p + p { margin-top: 8px; }
+
+    @media (max-width: 700px) {
+      .row { grid-template-columns: 1fr; }
+      .form-shell { padding: 24px 18px 28px; }
+    }
+    @media (max-width: 600px) {
+      .nav { justify-content: center; }
+      .nav ul { justify-content: center; gap: 14px; }
+      .hero { padding: 52px 16px 40px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .stars span { animation: none; opacity: .55; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+    <div class="nav">
+      <a href="index.html"><img src="assets/logo.png" alt="X Network Ltd"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="satellite-internet.html">Satellite internet</a></li>
+        <li><a href="satellite-quote.html" class="on">Request a quote</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="sky" aria-hidden="true">
+      <div class="stars" id="stars"></div>
+    </div>
+    <div class="hero-inner">
+      <svg class="sat-mark" viewBox="0 0 280 120" role="img" aria-label="Satellite">
+        <defs>
+          <linearGradient id="goldPanel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e8d48a"/>
+            <stop offset="45%" stop-color="#c9a227"/>
+            <stop offset="100%" stop-color="#6e5812"/>
+          </linearGradient>
+          <linearGradient id="bodyMetal" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#3a3a3c"/>
+            <stop offset="50%" stop-color="#1a1a1c"/>
+            <stop offset="100%" stop-color="#2c2c2e"/>
+          </linearGradient>
+        </defs>
+        <rect x="8" y="42" width="86" height="38" rx="2" fill="url(#goldPanel)" stroke="#8a7018" stroke-width="1"/>
+        <g fill="none" stroke="#0b0b0b" stroke-width="0.7" opacity="0.35">
+          <line x1="22" y1="42" x2="22" y2="80"/><line x1="36" y1="42" x2="36" y2="80"/>
+          <line x1="50" y1="42" x2="50" y2="80"/><line x1="64" y1="42" x2="64" y2="80"/>
+          <line x1="78" y1="42" x2="78" y2="80"/>
+          <line x1="8" y1="54" x2="94" y2="54"/><line x1="8" y1="66" x2="94" y2="66"/>
+        </g>
+        <rect x="94" y="56" width="10" height="8" fill="#c9a227"/>
+        <rect x="104" y="38" width="72" height="46" rx="5" fill="url(#bodyMetal)" stroke="#c9a227" stroke-width="1.4"/>
+        <rect x="112" y="46" width="22" height="10" rx="1" fill="#2a2410" stroke="#c9a227" stroke-width="0.5"/>
+        <rect x="140" y="46" width="22" height="10" rx="1" fill="#2a2410" stroke="#c9a227" stroke-width="0.5"/>
+        <circle cx="140" cy="70" r="4" fill="#c9a227"/>
+        <line x1="140" y1="38" x2="140" y2="18" stroke="#c9a227" stroke-width="1.6"/>
+        <ellipse cx="140" cy="16" rx="16" ry="7" fill="none" stroke="#e8d48a" stroke-width="1.6"/>
+        <ellipse cx="140" cy="16" rx="8" ry="3.2" fill="#1a1a1c" stroke="#c9a227" stroke-width="0.8"/>
+        <line x1="160" y1="84" x2="172" y2="108" stroke="#9a968c" stroke-width="1.4"/>
+        <rect x="176" y="56" width="10" height="8" fill="#c9a227"/>
+        <rect x="186" y="42" width="86" height="38" rx="2" fill="url(#goldPanel)" stroke="#8a7018" stroke-width="1"/>
+        <g fill="none" stroke="#0b0b0b" stroke-width="0.7" opacity="0.35">
+          <line x1="200" y1="42" x2="200" y2="80"/><line x1="214" y1="42" x2="214" y2="80"/>
+          <line x1="228" y1="42" x2="228" y2="80"/><line x1="242" y1="42" x2="242" y2="80"/>
+          <line x1="256" y1="42" x2="256" y2="80"/>
+          <line x1="186" y1="54" x2="272" y2="54"/><line x1="186" y1="66" x2="272" y2="66"/>
+        </g>
+      </svg>
+      <p class="kicker">Satellite internet</p>
+      <h1>Request a quote</h1>
+      <p class="lead">Tell us about the site and when you would like a call. We visit first, then we quote. There are no prices on this page.</p>
+      <p class="motto">We can. We will. We shall.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="quote">
+    <h2>Arrange a call</h2>
+    <hr class="rule">
+    <p class="lead">Complete the form and we will confirm your call within one working day. You can also email <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a> or call <a href="tel:+447575645447">07575 645447</a>.</p>
+
+    <div class="form-shell">
+      <!--
+        Backend: Formsubmit (https://formsubmit.co), same method as the Careers CV form.
+        Posts to xnetworkltd@gmail.com, with CC to dwaugh1010@gmail.com.
+        No API key is required.
+        Live mode (data-draft="false"). Submissions post to Formsubmit.
+        After first live submit, click Activate Form in xnetworkltd@gmail.com
+        (check spam and Promotions). Do not share the public link in outreach
+        until that activation is done.
+      -->
+      <form id="quote-form" class="quote" action="https://formsubmit.co/xnetworkltd@gmail.com" method="POST" data-draft="false" novalidate>
+        <input type="hidden" name="_subject" value="Satellite internet quote request — X Network Ltd">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_cc" value="dwaugh1010@gmail.com">
+        <input type="hidden" name="_next" value="https://xnetworkltd.co.uk/satellite-quote-thanks.html">
+        <input type="hidden" name="_replyto" id="replyto" value="">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <p class="form-note compact">Required fields are marked with an asterisk (*). Preferred call times are UK time (Europe/London).</p>
+
+        <div class="row">
+          <div class="field">
+            <label for="name">Name *</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="company">Company *</label>
+            <input id="company" name="company" type="text" autocomplete="organization" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="role">Your role *</label>
+          <input id="role" name="role" type="text" autocomplete="organization-title" required>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone *</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="sector">Sector *</label>
+            <select id="sector" name="sector" required>
+              <option value="" selected disabled>Please choose</option>
+              <option value="Construction site">Construction site</option>
+              <option value="Utility">Utility</option>
+              <option value="Rural business">Rural business</option>
+              <option value="Event">Event</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="area">Site postcode or area *</label>
+            <input id="area" name="site_postcode_or_area" type="text" autocomplete="postal-code" required>
+          </div>
+        </div>
+
+        <div class="field other-detail" id="sector-other-wrap">
+          <label for="sector-other">Please say which sector</label>
+          <input id="sector-other" name="sector_other" type="text">
+        </div>
+
+        <fieldset class="choices">
+          <legend>What needs connecting *</legend>
+          <p class="form-note compact">Tick all that apply.</p>
+          <div class="choice-list">
+            <label class="choice"><input type="checkbox" name="connect_cabins" value="Yes" data-need="1"><span>Cabins</span></label>
+            <label class="choice"><input type="checkbox" name="connect_cctv" value="Yes" data-need="1"><span>CCTV</span></label>
+            <label class="choice"><input type="checkbox" name="connect_welfare" value="Yes" data-need="1"><span>Welfare</span></label>
+            <label class="choice"><input type="checkbox" name="connect_office" value="Yes" data-need="1"><span>Office</span></label>
+            <label class="choice"><input type="checkbox" name="connect_other" id="connect-other" value="Yes" data-need="1"><span>Other</span></label>
+          </div>
+          <div class="field other-detail" id="connect-other-wrap" style="margin-top:10px">
+            <label for="connect-other-text">Please say what else needs connecting</label>
+            <input id="connect-other-text" name="connect_other_detail" type="text">
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="duration">Expected duration *</label>
+          <select id="duration" name="expected_duration" required>
+            <option value="" selected disabled>Please choose</option>
+            <option value="Temporary">Temporary</option>
+            <option value="Long-term">Long-term</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="call-day">Preferred call day *</label>
+            <input id="call-day" name="preferred_call_day" type="date" required>
+          </div>
+          <div class="field">
+            <label for="call-time">Preferred time window (UK time) *</label>
+            <select id="call-time" name="preferred_time_window_uk" required>
+              <option value="" selected disabled>Please choose</option>
+              <option value="Morning (09:00–12:00 UK)">Morning (09:00–12:00 UK)</option>
+              <option value="Midday (12:00–14:00 UK)">Midday (12:00–14:00 UK)</option>
+              <option value="Afternoon (14:00–17:00 UK)">Afternoon (14:00–17:00 UK)</option>
+              <option value="Anytime during working hours">Anytime during working hours</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Anything we should know before the call."></textarea>
+        </div>
+
+        <label class="consent">
+          <input id="consent" name="consent" type="checkbox" value="Yes" required>
+          <span>I agree that X Network Ltd can use these details to handle this quote request and to arrange a call. We will not share your details for marketing. Email <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a> if you want your details deleted. *</span>
+        </label>
+
+        <button type="submit" id="submit-btn">Request a call</button>
+      </form>
+
+      <p class="form-status" id="form-status" role="status">
+        <strong>We'll confirm your call within one working day.</strong>
+      </p>
+    </div>
+
+    <p class="form-note">You can also call <a href="tel:+447575645447">07575 645447</a> or email <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <p class="motto">We can. We will. We shall.</p>
+    <p class="copyright-notice">&copy; 2026 X Network Ltd / David Waugh. All rights reserved. Company No. 17245671.</p>
+    <p><a href="tel:+447575645447">07575 645447</a> &middot; <a href="mailto:xnetworkltd@gmail.com">xnetworkltd@gmail.com</a></p>
+    <p>A service of X Network Ltd.</p>
+    <p>David Waugh, Director</p>
+  </footer>
+
+  <script>
+    (function () {
+      var box = document.getElementById("stars");
+      if (box) {
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var n = reduced ? 40 : 80;
+        var html = "";
+        for (var i = 0; i < n; i++) {
+          var x = Math.random() * 100;
+          var y = Math.random() * 100;
+          var s = Math.random() < 0.8 ? 2 : 3;
+          var d = (2 + Math.random() * 4).toFixed(1);
+          var delay = (Math.random() * 4).toFixed(1);
+          html += '<span style="left:' + x + '%;top:' + y + '%;--s:' + s + 'px;animation-duration:' + d + 's;animation-delay:' + delay + 's"></span>';
+        }
+        box.innerHTML = html;
+      }
+
+      var form = document.getElementById("quote-form");
+      var status = document.getElementById("form-status");
+      var email = document.getElementById("email");
+      var replyto = document.getElementById("replyto");
+      var sector = document.getElementById("sector");
+      var sectorOther = document.getElementById("sector-other-wrap");
+      var connectOther = document.getElementById("connect-other");
+      var connectOtherWrap = document.getElementById("connect-other-wrap");
+      var day = document.getElementById("call-day");
+      var needs = form.querySelectorAll("[data-need]");
+
+      function todayISO() {
+        var now = new Date();
+        var y = now.getFullYear();
+        var m = String(now.getMonth() + 1).padStart(2, "0");
+        var d = String(now.getDate()).padStart(2, "0");
+        return y + "-" + m + "-" + d;
+      }
+      if (day) day.setAttribute("min", todayISO());
+
+      function toggleOther() {
+        if (sector && sectorOther) {
+          sectorOther.classList.toggle("show", sector.value === "Other");
+        }
+        if (connectOther && connectOtherWrap) {
+          connectOtherWrap.classList.toggle("show", connectOther.checked);
+        }
+      }
+      if (sector) sector.addEventListener("change", toggleOther);
+      if (connectOther) connectOther.addEventListener("change", toggleOther);
+
+      form.addEventListener("submit", function (e) {
+        if (email && replyto) replyto.value = email.value.trim();
+
+        if (!form.checkValidity()) {
+          e.preventDefault();
+          form.reportValidity();
+          return;
+        }
+
+        var anyNeed = false;
+        needs.forEach(function (el) { if (el.checked) anyNeed = true; });
+        if (!anyNeed) {
+          e.preventDefault();
+          connectOther.setCustomValidity("Please choose what needs connecting.");
+          connectOther.reportValidity();
+          return;
+        }
+        connectOther.setCustomValidity("");
+
+        if (sector.value === "Other" && !document.getElementById("sector-other").value.trim()) {
+          e.preventDefault();
+          document.getElementById("sector-other").setCustomValidity("Please say which sector.");
+          document.getElementById("sector-other").reportValidity();
+          return;
+        }
+        document.getElementById("sector-other").setCustomValidity("");
+
+        if (connectOther.checked && !document.getElementById("connect-other-text").value.trim()) {
+          e.preventDefault();
+          document.getElementById("connect-other-text").setCustomValidity("Please say what else needs connecting.");
+          document.getElementById("connect-other-text").reportValidity();
+          return;
+        }
+        document.getElementById("connect-other-text").setCustomValidity("");
+
+        // Safety: if data-draft is left on, do not post to Formsubmit.
+        if (form.getAttribute("data-draft") === "true") {
+          e.preventDefault();
+          form.style.display = "none";
+          if (status) {
+            status.classList.add("show");
+            status.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }
+      });
+
+      needs.forEach(function (el) {
+        el.addEventListener("change", function () { connectOther.setCustomValidity(""); });
+      });
+    })();
+  </script>
+</body>
+</html>
