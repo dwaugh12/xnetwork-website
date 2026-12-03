@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Ducts and cable installation</title>
+  <desc id="desc">Black and gold illustration of a trench with ducts and a cable being installed.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="68%">
+      <stop offset="0%" stop-color="#1c1708"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d48b"/>
+      <stop offset="45%" stop-color="#c9a227"/>
+      <stop offset="100%" stop-color="#8a7018"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8a7018"/>
+      <stop offset="50%" stop-color="#e8d48b"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfc56a"/>
+      <stop offset="35%" stop-color="#c9a227"/>
+      <stop offset="100%" stop-color="#6e5912"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2410"/>
+      <stop offset="100%" stop-color="#12100a"/>
+    </linearGradient>
+    <linearGradient id="cable" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e6b0"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1080" height="8" fill="#c9a227"/>
+
+  <!-- ground surface -->
+  <path d="M0 430 H1080" stroke="#c9a227" stroke-width="2" opacity="0.55"/>
+  <path d="M0 430 H1080 V1080 H0 Z" fill="url(#earth)" opacity="0.95"/>
+  <!-- subtle ground hatch -->
+  <g stroke="#c9a227" stroke-width="1" opacity="0.08">
+    <path d="M0 520 H1080M0 610 H1080M0 700 H1080M0 790 H1080M0 880 H1080M0 970 H1080"/>
+  </g>
+
+  <!-- trench cutaway -->
+  <path d="M160 430 L250 860 H830 L920 430 Z" fill="#0a0a0a" stroke="#c9a227" stroke-width="2.5" opacity="0.98"/>
+  <path d="M160 430 L250 860 L280 860 L190 430 Z" fill="#1a160c" stroke="none"/>
+  <path d="M920 430 L830 860 L800 860 L890 430 Z" fill="#15130c" stroke="none"/>
+
+  <!-- bedding -->
+  <rect x="280" y="790" width="520" height="50" fill="#16120a" stroke="#8a7018" stroke-width="1.2"/>
+
+  <!-- three ducts -->
+  <g filter="url(#soft)">
+    <rect x="310" y="700" width="460" height="70" rx="35" fill="url(#pipe)" stroke="#e8d48b" stroke-width="1.5"/>
+    <rect x="310" y="612" width="460" height="70" rx="35" fill="url(#pipe)" stroke="#e8d48b" stroke-width="1.5"/>
+    <rect x="310" y="524" width="460" height="70" rx="35" fill="url(#pipe)" stroke="#e8d48b" stroke-width="1.5"/>
+    <!-- bore openings (left) -->
+    <ellipse cx="310" cy="735" rx="28" ry="35" fill="#0b0b0b" stroke="#e8d48b" stroke-width="2"/>
+    <ellipse cx="310" cy="647" rx="28" ry="35" fill="#0b0b0b" stroke="#e8d48b" stroke-width="2"/>
+    <ellipse cx="310" cy="559" rx="28" ry="35" fill="#0b0b0b" stroke="#e8d48b" stroke-width="2"/>
+    <!-- right caps -->
+    <ellipse cx="770" cy="735" rx="28" ry="35" fill="url(#gold)" stroke="#e8d48b" stroke-width="1.5"/>
+    <ellipse cx="770" cy="647" rx="28" ry="35" fill="url(#gold)" stroke="#e8d48b" stroke-width="1.5"/>
+    <ellipse cx="770" cy="559" rx="28" ry="35" fill="url(#gold)" stroke="#e8d48b" stroke-width="1.5"/>
+  </g>
+
+  <!-- cable entering the middle duct -->
+  <path d="M80 647 C 150 620, 210 700, 310 647" fill="none" stroke="url(#cable)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M80 647 C 150 620, 210 700, 310 647" fill="none" stroke="#0b0b0b" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round" opacity="0.55"/>
+  <!-- cable drum -->
+  <g transform="translate(120 250)">
+    <ellipse cx="0" cy="80" rx="86" ry="86" fill="#111" stroke="url(#goldH)" stroke-width="10"/>
+    <ellipse cx="0" cy="80" rx="48" ry="48" fill="#0b0b0b" stroke="#c9a227" stroke-width="3"/>
+    <circle cx="0" cy="80" r="10" fill="#c9a227"/>
+    <!-- wound cable suggestion -->
+    <path d="M-70 80 a70 70 0 0 0 140 0" fill="none" stroke="#c9a227" stroke-width="4" opacity="0.7"/>
+    <path d="M-58 80 a58 58 0 0 0 116 0" fill="none" stroke="#8a7018" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- chamber (right, at ground level) -->
+  <g transform="translate(860 300)">
+    <rect x="0" y="80" width="140" height="50" fill="#111" stroke="#c9a227" stroke-width="3"/>
+    <rect x="10" y="90" width="120" height="30" fill="none" stroke="#8a7018" stroke-width="2"/>
+    <rect x="20" y="40" width="100" height="40" fill="#16120a" stroke="#c9a227" stroke-width="2.5"/>
+    <line x1="20" y1="60" x2="120" y2="60" stroke="#c9a227" stroke-width="2"/>
+  </g>
+
+  <!-- gold corner ticks -->
+  <path d="M40 40 H140 M40 40 V140" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <path d="M1040 40 H940 M1040 40 V140" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <path d="M40 1040 H140 M40 1040 V940" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <path d="M1040 1040 H940 M1040 1040 V940" fill="none" stroke="#c9a227" stroke-width="3"/>
+</svg>
